@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #21283f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 600px;
+    padding: 40px;
+    background: #1b2236;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 10px;
+}
+
+h2 span {
+    color: #00A86B;
+}
+
+.secure {
+    color: #9ca3af;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #00A86B;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 24px;
+    width: 220px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+}
+
+button:hover {
+    background: #008f5a;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #39415f;
+    margin: 30px 0;
+}
+
+.password {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.password p {
+    flex: 1;
+    background: #27304b;
+    border: 1px solid #39415f;
+    color: #00A86B;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    font-family: "Courier New", monospace;
+    font-size: 1rem;
+    min-height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.password p:hover {
+    border-color: #00A86B;
+    transform: translateY(-2px);
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .container {
+        width: 90%;
+        padding: 30px;
+    }
+
+    h2 {
+        font-size: 2.2rem;
+    }
+
+    .password {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
